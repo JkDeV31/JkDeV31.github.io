@@ -21,6 +21,12 @@ O repositório contém o portfólio estático elaborado nas etapas anteriores. A
 
 **Todo o conteúdo fora do `<head>`, CSS, JavaScript e imagens dos três projetos permanece inalterado.**
 
+## Capa social atual — V2
+
+O arquivo `img/preview-social-jkdev.png` (1200 × 630 px) apresenta o logotipo oficial **JkDeV Signature Tech V03**, a mensagem sobre **sites e landing pages responsivas** para pequenos negócios e profissionais autônomos, e a identificação do portfólio de Cleverson Lemes. A paleta azul-escuro, ciano e violeta segue a identidade da marca.
+
+As interfaces de computador e celular na capa são **ilustrações conceituais**, não capturas literais do site nem trabalhos entregues a clientes. O `index.html` utiliza esse arquivo nos metadados Open Graph e Twitter Card, com textos alternativos descritivos.
+
 ## Estrutura enviada ao repositório
 
 Os 14 arquivos foram enviados à branch `main`, mantendo `index.html` e `.nojekyll` **na raiz do repositório**, sem a pasta intermediária `jkdev-portfolio-etapa-10`:
